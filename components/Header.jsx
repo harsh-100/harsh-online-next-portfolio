@@ -1,15 +1,13 @@
+import { MdOutlineDarkMode, MdOutlineLightMode } from "react-icons/md";
 /* eslint-disable @next/next/no-img-element */
-import { useState, useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
-import { useRouter } from "next/router";
-import { useTheme } from "next-themes";
 import Image from "next/image";
 import Link from "next/link";
-
-import { MdOutlineLightMode, MdOutlineDarkMode } from "react-icons/md";
-
 import pranjal_header_black from "@/public/pranjal-header-black.svg";
 import pranjal_header_white from "@/public/pranjal-header-white.svg";
+import { useRouter } from "next/router";
+import { useTheme } from "next-themes";
 
 const Header = () => {
   const { systemTheme, theme, setTheme } = useTheme();
@@ -78,13 +76,22 @@ const Header = () => {
     >
       <div className="flex justify-between md:space-x-10 lg:space-x-12 xl:space-x-16 md:flex items-center place-items-center md:justify-center py-3 md:px-10 px-8">
         <div className="select-none order-2 md:order-1 cursor-pointer flex items-center text-gray-800">
-          <Link href={"/"} className="">
+          {/* replace it with svg image of logo for my site reminder_1 */}
+          <h3
+            className={`text-lg font-bold ${
+              currentTheme === "dark" ? "text-white" : "text-black"
+            } `}
+          >
+            Harsh
+          </h3>
+
+          {/* <Link href={"/"} className="">
             {currentTheme === "dark" ? (
               <Image src={pranjal_header_white} alt="header" width="100" />
             ) : (
               <Image src={pranjal_header_black} alt="header" width="100" />
             )}
-          </Link>
+          </Link> */}
         </div>
         {currentTheme === "dark" ? (
           <button

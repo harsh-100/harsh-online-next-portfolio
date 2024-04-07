@@ -1,18 +1,15 @@
-import { useEffect } from "react";
-
-import { useTheme } from "next-themes";
-import Head from "next/head";
-import Image from "next/image";
-
 import CategoryCard from "@/components/CategoryCard";
-
 import Flash from "@/public/Flash.svg";
+import Head from "next/head";
 import HeroBlack from "@/public/hero-black.png";
 import HeroWhite from "@/public/hero-white.png";
+import Image from "next/image";
 import Rocket from "@/public/Rocket.svg";
 import Sparkles from "@/public/Sparkles.svg";
 import love_black from "@/public/love-black.svg";
 import love_white from "@/public/love-white.svg";
+import { useEffect } from "react";
+import { useTheme } from "next-themes";
 
 export default function About() {
   const { systemTheme, theme, setTheme } = useTheme();
@@ -46,7 +43,7 @@ export default function About() {
                 height={800}
                 width={800}
                 className="select-none h-40 w-40"
-                alt="pranjal shikhar"
+                alt="Harsh Agarwal"
                 priority
               />
             </div>
@@ -138,7 +135,7 @@ export default function About() {
                 target="blank"
               >
                 {" "}
-                Pranjal Shikhar Sinha{" "}
+                Harsh Agarwal
               </a>{" "}
               or you can DM me on{" "}
               <span className="text-orange-500 font-bold">Instagram</span>{" "}
@@ -149,7 +146,7 @@ export default function About() {
                 className=" font-semibold underline underline-offset-4 decoration-2 decoration-purple-400 dark:hover:text-purple-400 hover:text-purple-700 cursor-pointer select "
               >
                 {" "}
-                @pranjal.fig{" "}
+                @harsh.fig{" "}
               </a>{" "}
             </p>
           </div>

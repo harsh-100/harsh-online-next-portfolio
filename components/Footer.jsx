@@ -1,13 +1,14 @@
 import { useEffect, useState } from "react";
-import Link from "next/link";
-import { FiGitBranch } from "react-icons/fi";
-import { FaRegStar } from "react-icons/fa";
-import LinkedIn from "../public/icons/linkedin@2x.png";
-import GitHub from "../public/icons/github@2x.png";
+
 import Behance from "../public/icons/behance@2x.png";
-import Instagram from "../public/icons/instagram@2x.png";
+import { FaRegStar } from "react-icons/fa";
+import { FiGitBranch } from "react-icons/fi";
+import GitHub from "../public/icons/github@2x.png";
 import Gmail from "../public/icons/google@2x.png";
 import Image from "next/image";
+import Instagram from "../public/icons/instagram@2x.png";
+import Link from "next/link";
+import LinkedIn from "../public/icons/linkedin@2x.png";
 import Star from "@/public/Star.svg";
 
 const Footer = () => {
@@ -22,7 +23,7 @@ const Footer = () => {
   useEffect(() => {
     const getData = async () => {
       const data = await fetch(
-        "https://api.github.com/repos/pranjalshikhar/portfolio-v3"
+        "https://api.github.com/repos/harsh-100/daily-mern-stack"
       ).then((res) => res.json());
       setMetaData({
         star: data.stargazers_count,
@@ -98,7 +99,7 @@ const Footer = () => {
               isHovering && "scale-150 blur-[6px]"
             } group font-bold animate-text duration-700 transition-all linear  group-hover:bg-white lg:text-gray-700 lg:dark:text-white/40 lg:group-hover:text-transparent bg-gradient-to-r mb-2 from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent text-sm sm:text-base md:text-lg`}
           >
-            pranjal shikhar sinha
+            Harsh Agarwal
           </p>
           {isHovering && (
             <p

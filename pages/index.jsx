@@ -1,18 +1,15 @@
-import { useEffect } from "react";
-import { useTheme } from "next-themes";
-import Head from "next/head";
-import Image from "next/image";
-
-import Contact from "@/components/Contact";
-import Experience from "@/components/Experience";
-
-import { BsArrowUpRight } from "react-icons/bs";
-
 import Avatar_Black from "@/public/Avatar-black.svg";
 import Avatar_White from "@/public/Avatar-white.svg";
 import BooBlack from "@/public/boo-black.svg";
 import BooWhite from "@/public/boo-white.svg";
+import { BsArrowUpRight } from "react-icons/bs";
+import Contact from "@/components/Contact";
+import Experience from "@/components/Experience";
+import Head from "next/head";
+import Image from "next/image";
 import Link from "next/link";
+import { useEffect } from "react";
+import { useTheme } from "next-themes";
 
 export default function Home() {
   const { systemTheme, theme, setTheme } = useTheme();
@@ -21,7 +18,7 @@ export default function Home() {
   useEffect(() => {
     console.clear();
     console.log.apply(console, [
-      "%c Designed and Developed by Pranjal Shikhar %c %c🚀 %c\n",
+      "%c Designed and Developed by Harsh Agarwal %c %c🚀 %c\n",
       "color: #fff; background: #8000ff; padding:5px 0;",
       "color: #fff; background: #242424; padding:5px 0 5px 5px;",
       "background: #242424; padding:5px 0",
@@ -50,7 +47,7 @@ export default function Home() {
             />
             <div className="flex flex-col ml-4">
               <h2 className="flex sm:text-2xl md:text-2xl lg:text-2xl">
-                <span className="font-semibold">pranjal shikhar</span>
+                <span className="font-semibold">Harsh Agarwal</span>
                 <span>
                   <Image
                     src={currentTheme === "dark" ? BooWhite : BooBlack}
@@ -62,11 +59,11 @@ export default function Home() {
               </h2>
               <h3>
                 <Link
-                  href={"https://www.linkedin.com/in/pranjalshikhar"}
+                  href={"https://www.linkedin.com/in/harsh-agarwal-669221192/"}
                   target="_blank"
                   className="text-[#717171bb] flex items-center"
                 >
-                  <p>@pranjal</p>
+                  <p>@harsh</p>
                   <BsArrowUpRight className="stroke-1 h-3" />
                 </Link>
               </h3>
