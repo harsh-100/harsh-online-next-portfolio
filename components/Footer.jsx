@@ -37,7 +37,7 @@ const Footer = () => {
     <div className=" flex select-none text-sm  py-16 mt-16 flex-col h-max items-center mx-auto justify-center">
       <div className="flex justify-center space-x-4 md:space-x-6 dark:text-white/70 text-gray-500 text-[0.6rem] sm:text-xs md:text-sm lg:text-md mt-2">
         <Link
-          href="https://www.linkedin.com/in/pranjalshikhar"
+          href="https://www.linkedin.com/in/harsh-agarwal-669221192/"
           target="blank"
           className=" dark:hover:text-purple-400 hover:text-purple-600 font-semibold"
         >
@@ -46,7 +46,7 @@ const Footer = () => {
           <Image src={LinkedIn} alt="linkedin" width="30" />
         </Link>
         <Link
-          href="https://github.com/pranjalshikhar?tab=repositories"
+          href="http://github.com/harsh-100"
           target="blank"
           className=" dark:hover:text-purple-400 hover:text-purple-600 font-semibold"
         >
@@ -55,7 +55,7 @@ const Footer = () => {
           <Image src={GitHub} alt="github" width="30" />
         </Link>
         <Link
-          href="https://www.behance.net/pranjalshikhar"
+          href="https://www.behance.net/"
           target="blank"
           className=" dark:hover:text-purple-400 hover:text-purple-600 font-semibold"
         >
@@ -64,7 +64,7 @@ const Footer = () => {
           <Image src={Behance} alt="behnace" width="30" />
         </Link>
         <a
-          href="https://instagram.com/pranjal.fig"
+          href="https://instagram.com/06_harsh_9219/"
           target="blank"
           className=" dark:hover:text-purple-400 hover:text-purple-600 font-semibold"
         >
@@ -73,7 +73,7 @@ const Footer = () => {
           <Image src={Instagram} alt="instagram" width="30" />
         </a>
         <Link
-          href="mailto:shikhar.pranjal3@gmail.com"
+          href="mailto:26harshagarwal@gmail.com"
           target="blank"
           rel="noreferrer"
           className=" dark:hover:text-purple-400 hover:text-purple-600 font-semibold"
@@ -84,7 +84,7 @@ const Footer = () => {
         </Link>
       </div>
       <a
-        href="https://github.com/pranjalshikhar/portfolio-v3"
+        href="https://github.com/harsh-100"
         target="blank"
         rel="noreferrer"
         className="flex flex-col text-center group hover:text-purple-800 w-max hover:font-black items-center text-gray-600 text-[0.6rem] sm:text-xs md:text-sm lg:text-md mt-8 md:mt-12 font-syne"

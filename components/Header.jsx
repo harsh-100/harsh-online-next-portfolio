@@ -18,6 +18,7 @@ const Header = () => {
     { name: "work", link: "/work" },
     { name: "about", link: "/about" },
     { name: "tech", link: "/tech" },
+    { name: "docs", link: "https://docs.harshagarwal.online/" },
   ];
   const [isScrolled, setIsScrolled] = useState(false);
   let [open, setOpen] = useState(false);
@@ -77,13 +78,15 @@ const Header = () => {
       <div className="flex justify-between md:space-x-10 lg:space-x-12 xl:space-x-16 md:flex items-center place-items-center md:justify-center py-3 md:px-10 px-8">
         <div className="select-none order-2 md:order-1 cursor-pointer flex items-center text-gray-800">
           {/* replace it with svg image of logo for my site reminder_1 */}
-          <h3
-            className={`text-lg font-bold ${
-              currentTheme === "dark" ? "text-white" : "text-black"
-            } `}
-          >
-            Harsh
-          </h3>
+          <Link href={"/"} className="">
+            <h3
+              className={`text-lg font-bold ${
+                currentTheme === "dark" ? "text-white" : "text-black"
+              } `}
+            >
+              Harsh
+            </h3>
+          </Link>
 
           {/* <Link href={"/"} className="">
             {currentTheme === "dark" ? (
