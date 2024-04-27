@@ -1,11 +1,9 @@
+import { BsArrowUpRight } from "react-icons/bs";
+import FloatBlack from "@/public/float-black.svg";
+import FloatWhite from "@/public/float-white.svg";
 import Image from "next/image";
 import Link from "next/link";
 import { useTheme } from "next-themes";
-
-import { BsArrowUpRight } from "react-icons/bs";
-
-import FloatBlack from "@/public/float-black.svg";
-import FloatWhite from "@/public/float-white.svg";
 
 const Experience = () => {
   const { systemTheme, theme, setTheme } = useTheme();
@@ -29,8 +27,8 @@ const Experience = () => {
         <div className="bg-purple-400  h-28 w-28 flex-col justify-end mx-auto blur-none z-40 items-center text-center text-xl text-white font-medium rounded-lg p-2">
           <div className="basis-[60%] text-5xl font-black ">
             <h2 className="text-border mt-1 ">
-              {diffYears}
-              <sup className="text-lg">{`.${diffMonths + 1}`}</sup>
+              {2}
+              <sup className="text-lg">{`.${2 + 1}`}</sup>
             </h2>
           </div>
           <div className="basis-[30%] text-xs mt-3 font-out">

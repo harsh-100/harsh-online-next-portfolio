@@ -1,4 +1,4 @@
-import { Html, Head, Main, NextScript } from "next/document";
+import { Head, Html, Main, NextScript } from "next/document";
 
 export default function Document() {
   return (
@@ -8,14 +8,14 @@ export default function Document() {
       lang="en"
     >
       <Head>
-        {/* <title>pranjal ✦ developer, designer</title> */}
-        <meta name="title" content="pranjal ✦ developer, designer" />
-        <meta name="description" content="Developer // Designer // Weeb" />
+        {/* <title>harsh ✦ developer, designer</title> */}
+        <meta name="title" content="harsh ✦ developer, designer" />
+        <meta name="description" content="Developer // Designer // Web" />
 
         {/* <!-- Open Graph / Facebook --> */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://pranjalshikhar.vercel.app/" />
-        <meta property="og:title" content="pranjal ✦ developer, designer" />
+        <meta property="og:url" content="https://harshagarwal.online/" />
+        <meta property="og:title" content="harsh ✦ developer, designer" />
         <meta
           property="og:description"
           content="Developer // Designer // Weeb"
@@ -27,17 +27,11 @@ export default function Document() {
 
         {/* <!-- Twitter --> */}
         <meta property="twitter:card" content="summary_large_image" />
-        <meta
-          property="twitter:url"
-          content="https://pranjalshikhar.vercel.app/"
-        />
-        <meta
-          property="twitter:title"
-          content="pranjal ✦ developer, designer"
-        />
+        <meta property="twitter:url" content="https://harshagarwal.online/" />
+        <meta property="twitter:title" content="harsh ✦ developer, designer" />
         <meta
           property="twitter:description"
-          content="Developer // Designer // Weeb"
+          content="Developer // Designer // Web"
         />
         <meta
           property="twitter:image"
@@ -45,8 +39,8 @@ export default function Document() {
         />
 
         {/* whatsapp */}
-        <meta property="og:site_name" content="pranjal ✦ developer, designer" />
-        <meta property="og:title" content="pranjal ✦ developer, designer" />
+        <meta property="og:site_name" content="harsh ✦ developer, designer" />
+        <meta property="og:title" content="harsh ✦ developer, designer" />
         <meta
           property="og:description"
           content="Developer // Designer // Weeb"
@@ -59,12 +53,12 @@ export default function Document() {
         <meta property="og:type" content="website" />
 
         {/* canonical links */}
-        <link rel="canonical" href="https://pranjalshikhar.vercel.app/" />
+        <link rel="canonical" href="https://harshagarwal.online/" />
         <link
           rel="search"
           href="/opensearch.xml"
           type="application/opensearchdescription+xml"
-          title="pranjal ✦ developer, designer"
+          title="harsh ✦ developer, designer"
         />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link

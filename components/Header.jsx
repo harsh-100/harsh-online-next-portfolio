@@ -18,6 +18,8 @@ const Header = () => {
     { name: "work", link: "/work" },
     { name: "about", link: "/about" },
     { name: "tech", link: "/tech" },
+    // { name: "podcast", link: "/podcasts" },
+
     { name: "docs", link: "https://docs.harshagarwal.online/" },
   ];
   const [isScrolled, setIsScrolled] = useState(false);

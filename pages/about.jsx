@@ -1,8 +1,8 @@
 import CategoryCard from "@/components/CategoryCard";
 import Flash from "@/public/Flash.svg";
 import Head from "next/head";
-import HeroBlack from "@/public/hero-black.png";
-import HeroWhite from "@/public/hero-white.png";
+import HeroBlack from "@/public/hero-black.JPG";
+import HeroWhite from "@/public/hero-black.JPG";
 import Image from "next/image";
 import Rocket from "@/public/Rocket.svg";
 import Sparkles from "@/public/Sparkles.svg";
@@ -26,7 +26,7 @@ export default function About() {
   return (
     <div className="px-10 sm:px-20 md:px-32 lg:mb-12 lg:px-60 mx-auto max-w-[75rem]">
       <Head>
-        <title>about ✦ pranjal</title>
+        <title>about ✦ harsh</title>
         <link rel="icon" href="/Avatar-white.svg" />
       </Head>
       <main className="  max-w-screen ">
@@ -40,9 +40,9 @@ export default function About() {
             <div className="mx-auto transition-all duration-1000 ease-in-out -mt-8">
               <Image
                 src={currentTheme === "dark" ? HeroBlack : HeroWhite}
-                height={800}
-                width={800}
-                className="select-none h-40 w-40"
+                height={600}
+                width={600}
+                className="select-none h-40 w-40 rounded-full"
                 alt="Harsh Agarwal"
                 priority
               />
