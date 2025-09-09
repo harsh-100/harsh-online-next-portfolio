@@ -56,6 +56,27 @@ const tech = () => {
       bg: "bg-gray-900",
       text: "text-gray-50",
     },
+
+    {
+      title: "Power Apps",
+      id: 5,
+      main: "/icons/power-apps.svg",
+      desc: "A low-code development platform to quickly build custom business apps with drag-and-drop simplicity.",
+      tag: "develop",
+      bg: "bg-gray-900",
+      text: "text-gray-50",
+    },
+
+    {
+      title: "Power Automate",
+      id: 6,
+      main: "/icons/power-automate.svg",
+      desc: "A workflow automation tool that connects apps, services, and data to streamline repetitive tasks.",
+      tag: "develop",
+      bg: "bg-gray-900",
+      text: "text-gray-50",
+    },
+
     {
       title: "Tailwind CSS",
       id: 5,

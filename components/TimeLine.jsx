@@ -4,8 +4,23 @@ const TimeLine = () => {
   const data = [
     {
       id: 0,
+      title: "Power Apps & Power Automate Developer",
+      duration: "July 2024 – Present",
+      org: "Celebal Technologies",
+      skills: [
+        "Power Apps",
+        "Power Automate",
+        "Dataverse",
+        "Model-Driven Apps",
+        "Canvas Apps",
+      ],
+      class:
+        "bg-purple-100 text-purple-800 text-sm font-medium me-2 px-2.5 py-0.5 rounded dark:bg-purple-900 dark:text-purple-300",
+    },
+    {
+      id: 1,
       title: "Software Developer",
-      duration: "Apr 2023",
+      duration: "Apr 2023 – July 2024",
       org: "Ongraph Tech",
       skills: [
         "Next.js",
@@ -19,28 +34,28 @@ const TimeLine = () => {
         "bg-red-100 text-red-800 text-sm font-medium me-2 px-2.5 py-0.5 rounded dark:bg-red-900 dark:text-red-300",
     },
     {
-      id: 1,
+      id: 2,
       title: "Software Trainee",
-      duration: "Oct 2022 - Apr 2023",
+      duration: "Oct 2022 – Apr 2023",
       org: "Ongraph Tech",
       skills: ["JavaScript", "React.js", "Node.js", "Express.js", "MongoDB"],
       class:
         "bg-green-100 text-green-800 text-sm font-medium me-2 px-2.5 py-0.5 rounded dark:bg-green-900 dark:text-green-300",
     },
     {
-      id: 2,
-      title: "Node js Intern",
-      duration: "June 2022 - Aug 2022 ",
+      id: 3,
+      title: "Node.js Intern",
+      duration: "Jun 2022 – Aug 2022",
       org: "IMG Global Infotech",
-      skills: ["Node.js", "Express", "JWT", "Postgressql", "EJS"],
+      skills: ["Node.js", "Express", "JWT", "PostgreSQL", "EJS"],
       class:
         "bg-yellow-100 text-yellow-800 text-sm font-medium me-2 px-2.5 py-0.5 rounded dark:bg-yellow-900 dark:text-yellow-300",
     },
     {
-      id: 3,
-      title: "Web developer Intern",
-      duration: "Dec 2021 - Feb 2022",
-      org: "Tribal connect",
+      id: 4,
+      title: "Web Developer Intern",
+      duration: "Dec 2021 – Feb 2022",
+      org: "Tribal Connect",
       skills: ["HTML", "CSS", "PHP", "MySQL"],
       class:
         "bg-pink-100 text-pink-800 text-sm font-medium me-2 px-2.5 py-0.5 rounded dark:bg-pink-900 dark:text-pink-300",

@@ -79,7 +79,7 @@ export default function Home() {
             </p>
           </div>
         </div>
-        <div className="mt-28 mx-auto">
+        <div className="mt-20 mx-auto">
           <Experience />
         </div>
         <div className="mt-28 mx-auto ">

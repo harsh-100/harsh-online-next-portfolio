@@ -27,8 +27,8 @@ const Experience = () => {
         <div className="bg-purple-400  h-28 w-28 flex-col justify-end mx-auto blur-none z-40 items-center text-center text-xl text-white font-medium rounded-lg p-2">
           <div className="basis-[60%] text-5xl font-black ">
             <h2 className="text-border mt-1 ">
-              {2}
-              <sup className="text-lg">{`.${2 + 1}`}</sup>
+              {3}
+              <sup className="text-lg">{`.${3}`}</sup>
             </h2>
           </div>
           <div className="basis-[30%] text-xs mt-3 font-out">
@@ -72,10 +72,19 @@ const Experience = () => {
             Development
           </div>
           <div className="font-normal sm:text-[0.95rem] md:text-base text-center">
-            With a focus on React.js and Next.js centered tools, specialize in
-            crafting visually captivating and intuitively navigable websites.
-            Infusing each project with a touch of personality is my signature
-            touch.
+            Over the years, I have worked extensively on full-stack development,
+            specializing in{" "}
+            <span className="font-semibold">
+              React.js, Next.js, and the MERN stack
+            </span>{" "}
+            to deliver scalable, performant, and user-centric applications.
+            Alongside, I have also gained hands-on expertise in{" "}
+            <span className="font-semibold">
+              Power Platform (Power Apps and Power Automate)
+            </span>
+            , building low-code business solutions that streamline workflows and
+            improve efficiency. Every project I take on blends problem-solving
+            with creativity to craft products that truly make an impact.
           </div>
         </div>
         <div className="drop-shadow-xl flex flex-col space-y-4 mx-6 md:mx-20 lg:mx-0 md:w-[70%] lg:w-[80%] max-w-2xl rounded-[1.4rem] p-4 rounded-tl-none">
@@ -83,9 +92,15 @@ const Experience = () => {
             Design
           </div>
           <div className="font-normal sm:text-[0.95rem] md:text-base text-center">
-            With an artistic flair and a vibrant palette of colors, a design
-            transcends into a masterpiece, beckoning the user to embark on a
-            journey through its purposeful and visually captivating elements.
+            I believe design is more than just visuals—it’s about clarity,
+            usability, and experience. Whether structuring{" "}
+            <span className="font-semibold">
+              web interfaces, dashboards, or mobile screens
+            </span>
+            , I aim for clean layouts, intuitive navigation, and modern
+            aesthetics. My approach combines functionality with elegance so that
+            users not only interact with the product but also enjoy the journey
+            while doing so.
           </div>
         </div>
         <div className="relative w-full h-80 transition duration-150 ease-out">
@@ -103,10 +118,12 @@ const Experience = () => {
       </div>
       <div className="w-[80%] max-w-2xl mx-auto">
         <div className="text-center font-normal mb-6 tracking-normal text-sm leading-5 sm:text-base lg:text-lg ">
-          That was a short information about the domain that I have previously
-          worked on. while you&apos;re at it, have a look at few chosen works
-          that i have created using above domain.
+          That was a glimpse of the domains I have worked across—from full-stack
+          engineering and automation to low-code business solutions. Explore
+          some of my highlighted works that showcase how I combine technology,
+          design, and problem-solving to build impactful solutions.
         </div>
+
         <div className="flex justify-center space-x-3 md:space-x-6 lg:space-x-8 items-center  my-4">
           <div className=" group border-blue-400 hover:bg-blue-400 text-blue-500 hover:text-white hover:drop-shadow-2xl rounded-md md:rounded-xl px-2 py-1 md:px-4 md:py-2 shadow-md drop-shadow-lg dark:bg-blue-400 dark:shadow-none dark:hover:shadow-white select-none dark:text-white shadow-blue-300">
             <Link
