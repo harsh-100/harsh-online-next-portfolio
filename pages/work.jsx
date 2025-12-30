@@ -1,4 +1,4 @@
-import Head from "next/head";
+import { NextSeo } from "next-seo";
 import ProjectCard from "@/components/ProjectCard";
 import { useEffect } from "react";
 
@@ -13,10 +13,16 @@ export default function Wok() {
 
   return (
     <div className="px-10 sm:px-20 md:px-32 md:-mb-52 lg:mb-0 lg:px-60 mx-auto max-w-[75rem]">
-      <Head>
-        <title>work ✦ harsh</title>
-        <link rel="icon" href="/Avatar-white.svg" />
-      </Head>
+      <NextSeo
+        title="Work ✦ Harsh Agarwal"
+        description="Check out my portfolio of projects including web apps, automation tools, and more."
+        canonical="https://harshagarwal.dev/work"
+        openGraph={{
+          url: 'https://harshagarwal.dev/work',
+          title: 'Work ✦ Harsh Agarwal',
+          description: 'Check out my portfolio of projects including web apps, automation tools, and more.',
+        }}
+      />
       <main className="min-h-screen max-w-screen">
         <div className="pt-24 flex flex-col items-cen mx-auto">
           <h2

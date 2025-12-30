@@ -1,6 +1,6 @@
 import CategoryCard from "@/components/CategoryCard";
 import Flash from "@/public/Flash.svg";
-import Head from "next/head";
+import { NextSeo } from "next-seo";
 import HeroBlack from "@/public/hero-black.jpg";
 import HeroWhite from "@/public/hero-black.jpg";
 import Image from "next/image";
@@ -25,10 +25,24 @@ export default function About() {
 
   return (
     <div className="px-10 sm:px-20 md:px-32 lg:mb-12 lg:px-60 mx-auto max-w-[75rem]">
-      <Head>
-        <title>about ✦ harsh</title>
-        <link rel="icon" href="/Avatar-white.svg" />
-      </Head>
+      <NextSeo
+        title="About ✦ Harsh Agarwal"
+        description="Learn more about Harsh Agarwal, a Full-Stack Developer and Automation Engineer based in Dortmund, Germany."
+        canonical="https://harshagarwal.dev/about"
+        openGraph={{
+          url: 'https://harshagarwal.dev/about',
+          title: 'About ✦ Harsh Agarwal',
+          description: 'Learn more about Harsh Agarwal, a Full-Stack Developer and Automation Engineer based in Dortmund, Germany.',
+          images: [
+            {
+              url: 'https://harshagarwal.dev/images/profile.jpeg',
+              width: 800,
+              height: 600,
+              alt: 'Harsh Agarwal Profile',
+            },
+          ],
+        }}
+      />
       <main className="  max-w-screen ">
         <div className=" mx-auto pt-16 -pb-10 max-w-7xl">
           <div className=" mx-auto flex flex-col ">
@@ -120,7 +134,7 @@ export default function About() {
               <p>
                 When I’m not coding, you’ll find me teaching, reading, creating content, working out, or discovering new tech in Europe!
               </p>
-              
+
               <div className="mt-8 font-medium">
                 👉 If you’re building something exciting, innovative, or a game-changer — I’d love to collaborate!
               </div>

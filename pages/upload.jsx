@@ -1,4 +1,4 @@
-import Head from "next/head";
+import { NextSeo } from "next-seo";
 import ProjectCard from "@/components/ProjectCard";
 import { useEffect } from "react";
 
@@ -13,10 +13,11 @@ export default function UploadComponent() {
 
   return (
     <div className="px-10 sm:px-20 md:px-32 md:-mb-52 lg:mb-0 lg:px-60 mx-auto max-w-[75rem]">
-      <div>
-        <title>work ✦ harsh</title>
-        {/* <UnknownElementType reason="Something went wrong" /> */}
-      </div>
+      <NextSeo
+        title="Upload ✦ Harsh Agarwal"
+        description="Upload a mini blog."
+        noindex={true}
+      />
       <main className="min-h-screen max-w-screen">
         <div className="pt-24 flex flex-col items-cen mx-auto">
           <h2 className="selection:text-black/40 dark:selection:text-white/40 bg-gradient-to-br from-green-400 to-blue-600 bg-clip-text text-transparent items-center mx-auto text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-semibold">

@@ -1,14 +1,20 @@
-import Head from "next/head";
+import { NextSeo } from "next-seo";
 import React from "react";
 import TimeLine from "@/components/TimeLine";
 
 const Timeline = () => {
   return (
     <div className="px-10 sm:px-20 md:px-32 md:-mb-52 lg:mb-0 lg:px-60 mx-auto max-w-[75rem]">
-      <Head>
-        <title>timeline ✦ harsh</title>
-        <link rel="icon" href="/Avatar-white.svg" />
-      </Head>
+      <NextSeo
+        title="Timeline ✦ Harsh Agarwal"
+        description="A timeline of my professional journey and milestones."
+        canonical="https://harshagarwal.dev/timeline"
+        openGraph={{
+          url: 'https://harshagarwal.dev/timeline',
+          title: 'Timeline ✦ Harsh Agarwal',
+          description: 'A timeline of my professional journey and milestones.',
+        }}
+      />
       <main className="min-h-screen max-w-screen">
         <div className="pt-24 flex flex-col items-cen mx-auto">
           <h2

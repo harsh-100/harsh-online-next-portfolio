@@ -6,7 +6,7 @@ import { BsArrowUpRight } from "react-icons/bs";
 import Contact from "@/components/Contact";
 import Experience from "@/components/Experience";
 import WorkshopGallery from "@/components/WorkshopGallery";
-import Head from "next/head";
+import { NextSeo, SocialProfileJsonLd } from "next-seo";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect } from "react";
@@ -33,10 +33,40 @@ export default function Home() {
 
   return (
     <>
-      <Head>
-        <title>harsh ✦ developer, designer</title>
-        <link rel="icon" href="/Avatar-white.svg" />
-      </Head>
+      <NextSeo
+        title="Harsh Agarwal ✦ Full-Stack Developer"
+        description="Harsh Agarwal is a Full-Stack Developer and Automation Engineer specializing in MERN stack, Power Apps, and building scalable digital products."
+        canonical="https://harshagarwal.dev/"
+        openGraph={{
+          url: 'https://harshagarwal.dev/',
+          title: 'Harsh Agarwal ✦ Full-Stack Developer',
+          description: 'Harsh Agarwal is a Full-Stack Developer and Automation Engineer specializing in MERN stack, Power Apps, and building scalable digital products.',
+          images: [
+            {
+              url: 'https://harshagarwal.dev/images/profile.jpeg',
+              width: 800,
+              height: 600,
+              alt: 'Harsh Agarwal Profile',
+            },
+          ],
+          site_name: 'Harsh Agarwal',
+        }}
+        twitter={{
+          handle: '@harsh',
+          site: '@harsh',
+          cardType: 'summary_large_image',
+        }}
+      />
+      <SocialProfileJsonLd
+        type="Person"
+        name="Harsh Agarwal"
+        url="https://harshagarwal.dev"
+        sameAs={[
+          "https://www.linkedin.com/in/harsh-agarwal-669221192/",
+          "https://github.com/harsh-100",
+          "https://twitter.com/harsh"
+        ]}
+      />
       <div className="lg:min-h-screen px-10 sm:px-20 md:px-32 lg:mb-12 lg:px-60 mx-auto max-w-[75rem]">
         <div className="lg:h-screen 2xl:h-max max-w-[90rem] mx-auto">
           <div className="flex flex-row justify-between  items-center mt-20">

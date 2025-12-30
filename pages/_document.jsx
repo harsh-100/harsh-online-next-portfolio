@@ -8,39 +8,39 @@ export default function Document() {
       lang="en"
     >
       <Head>
-        {/* <title>harsh ✦ developer, designer</title> */}
-        <meta name="title" content="harsh ✦ developer, designer" />
-        <meta name="description" content="Developer // Designer // Web" />
+        {/* <title>harsh ✦ Automation AI Engineer</title> */}
+        <meta name="title" content="harsh ✦ Automation AI Engineer" />
+        <meta name="description" content="Automation AI Engineer // Full-Stack Developer // Web" />
 
         {/* <!-- Open Graph / Facebook --> */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://harshagarwal.online/" />
-        <meta property="og:title" content="harsh ✦ developer, designer" />
+        <meta property="og:url" content="https://harshagarwal.dev/" />
+        <meta property="og:title" content="harsh ✦ Automation AI Engineer" />
         <meta
           property="og:description"
-          content="Developer // Designer // Weeb"
+          content="Automation AI Engineer // Full-Stack Developer // Web"
         />
         <meta
           property="og:image"
-          content="https://res.cloudinary.com/dhtviyhse/image/upload/v1682600618/pranjalshikhar_i8znzx.jpg"
+          content="https://res.cloudinary.com/dekbrmxgq/image/upload/v1767134693/harshagarwal_lyqawa.jpg"
         />
 
         {/* <!-- Twitter --> */}
         <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content="https://harshagarwal.online/" />
-        <meta property="twitter:title" content="harsh ✦ developer, designer" />
+        <meta property="twitter:url" content="https://harshagarwal.dev/" />
+        <meta property="twitter:title" content="harsh ✦ Automation AI Engineer" />
         <meta
           property="twitter:description"
-          content="Developer // Designer // Web"
+          content="Automation AI Engineer // Full-Stack Developer // Web"
         />
         <meta
           property="twitter:image"
-          content="https://res.cloudinary.com/dhtviyhse/image/upload/v1682600618/pranjalshikhar_i8znzx.jpg"
+          content="https://res.cloudinary.com/dekbrmxgq/image/upload/v1767134693/harshagarwal_lyqawa.jpg"
         />
 
         {/* whatsapp */}
-        <meta property="og:site_name" content="harsh ✦ developer, designer" />
-        <meta property="og:title" content="harsh ✦ developer, designer" />
+        <meta property="og:site_name" content="harsh ✦ Automation AI Engineer" />
+        <meta property="og:title" content="harsh ✦ Automation AI Engineer" />
         <meta
           property="og:description"
           content="Developer // Designer // Weeb"
@@ -48,17 +48,17 @@ export default function Document() {
         <meta
           property="og:image"
           itemprop="image"
-          content="https://res.cloudinary.com/dhtviyhse/image/upload/v1682600618/pranjalshikhar_i8znzx.jpg"
+          content="https://res.cloudinary.com/dekbrmxgq/image/upload/v1767134693/harshagarwal_lyqawa.jpg"
         />
         <meta property="og:type" content="website" />
 
         {/* canonical links */}
-        <link rel="canonical" href="https://harshagarwal.online/" />
+        <link rel="canonical" href="https://harshagarwal.dev/" />
         <link
           rel="search"
           href="/opensearch.xml"
           type="application/opensearchdescription+xml"
-          title="harsh ✦ developer, designer"
+          title="harsh ✦ Automation AI Engineer"
         />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
