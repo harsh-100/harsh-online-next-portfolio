@@ -102,6 +102,7 @@ export default function Document() {
       <body className="back font-out mx-auto bg-[#fffdfd] dark:bg-[#000000] overflow-x-hidden lg:transform-gpu ">
         <Main />
         <NextScript />
+        <div style={{ display: "none" }}>harsh agarwal indianmusk</div>
       </body>
     </Html>
   );

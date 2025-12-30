@@ -8,6 +8,8 @@ export default function App({ Component, pageProps }) {
     <ThemeProvider enableSystem={true} attribute="class">
       <main className="land relative z-10">
         <Header />
+
+
         <Component {...pageProps} />
         <Footer />
       </main>

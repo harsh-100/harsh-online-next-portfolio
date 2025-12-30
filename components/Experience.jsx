@@ -38,7 +38,7 @@ const Experience = () => {
       </div>
       <div className="w-[80%] mx-auto">
         <div className="text-center max-w-2xl mx-auto tracking-normal leading-5 text-base sm:text-[1.1rem] lg:text-lg">
-          During these years of Frontend Development Experience, I have
+          During these years of Development Experience, I have
           developed a strong problem-solving and critical thinking skills, and
           am able to quickly adapt to new technologies and methods of working.
           Given are some skill-set that I have learned and am still actively
@@ -89,18 +89,11 @@ const Experience = () => {
         </div>
         <div className="drop-shadow-xl flex flex-col space-y-4 mx-6 md:mx-20 lg:mx-0 md:w-[70%] lg:w-[80%] max-w-2xl rounded-[1.4rem] p-4 rounded-tl-none">
           <div className="mx-auto text-center font-deca font-bold text-2xl dark:text-[#d58357] text-orange-500">
-            Design
+            Scaling
           </div>
           <div className="font-normal sm:text-[0.95rem] md:text-base text-center">
-            I believe design is more than just visuals—it’s about clarity,
-            usability, and experience. Whether structuring{" "}
-            <span className="font-semibold">
-              web interfaces, dashboards, or mobile screens
-            </span>
-            , I aim for clean layouts, intuitive navigation, and modern
-            aesthetics. My approach combines functionality with elegance so that
-            users not only interact with the product but also enjoy the journey
-            while doing so.
+            {/* write something about scaling */}
+            I have experience in scaling applications to handle high traffic and large datasets. I have also worked on optimizing applications to improve performance and reduce latency.
           </div>
         </div>
         <div className="relative w-full h-80 transition duration-150 ease-out">

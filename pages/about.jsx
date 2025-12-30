@@ -39,7 +39,7 @@ export default function About() {
             </h1>
             <div className="mx-auto transition-all duration-1000 ease-in-out -mt-8">
               <Image
-                src={currentTheme === "dark" ? HeroBlack : HeroWhite}
+                src="/images/profile.jpeg"
                 height={600}
                 width={600}
                 className="select-none h-40 w-40 rounded-full"
@@ -74,39 +74,57 @@ export default function About() {
           </div>
           <CategoryCard />
           <div className=" text-[0.92rem] text-base mx-12 font-light dark:text-white text-gray-900">
-            <p className="mt-6 mb-12 font-normal">
-              Front-end Engineer who develops modern, reactive, and
-              user-friendly web applications using the latest technologies.{" "}
-              <span className="inline-flex items-baseline">
-                <Image
-                  src={Rocket}
-                  alt="rocket"
-                  className="self-center w-5 h-5 mx-1"
-                />
-              </span>{" "}
-              Believe a perfect blend of UI architecture is one, where the goals
-              and needs are accounted for in an elegant, efficient, and robust
-              design of the user interface{" "}
-              <span className="inline-flex items-baseline">
-                <Image
-                  src={Sparkles}
-                  alt="rocket"
-                  className="self-center w-5 h-5 mx-1"
-                />
-              </span>{" "}
-              Experience in React.js, Next.js, and state management like
-              Redux.js with proficiency in web technologies like JavaScript,
-              Typescript, Tailwind CSS and SASS. building large-scale web
-              applications, cross-browser platforms, and design constraints on
-              the web, and building responsive user interfaces.{" "}
-              <span className="inline-flex items-baseline">
-                <Image
-                  src={Flash}
-                  alt="rocket"
-                  className="self-center w-5 h-5 mx-1"
-                />
-              </span>{" "}
-            </p>
+            <div className="mt-6 mb-12 font-normal text-gray-700 dark:text-white leading-relaxed space-y-6">
+              <p>
+                Hello! I’m <span className="font-bold text-indigo-500 dark:text-[#4cc9f0]">Harsh Agarwal</span>, a Full-Stack & Power Platform Developer based in Dortmund, Germany, currently pursuing my Master’s in Digital Transformation at FH Dortmund. I build digital products that don’t just work — they scale, perform, and improve real business operations.
+              </p>
+              <p>
+                My journey in tech started back in India, where I completed my B.Tech in Computer Science with  <span className="font-semibold">doubts and Curiosity</span>. What will happen if? and lot more questions pushed me into solving problems in the simplest way possible — and that mindset has pushed me into working across industries like SaaS, data intelligence, and automation.
+              </p>
+              <p>
+                Over the last few years, I have developed applications using the <span className="font-semibold">MERN Stack (React.js, Node.js, Next.js, MongoDB)</span> and later expanded into the <span className="font-semibold">Microsoft Power Platform</span> — building smarter internal tools that help companies operate faster and smarter. I’ve worked at companies including <span className="font-semibold">Ongraph Technologies</span> and <span className="font-semibold">Celebal Technologies</span> where I contributed to real-world systems and automation solutions used by thousands of users.
+              </p>
+
+              <div className="my-8 p-6 bg-indigo-50 dark:bg-indigo-900/20 rounded-lg border-l-4 border-indigo-500">
+                <p className="text-lg italic font-medium text-indigo-700 dark:text-indigo-300">
+                  💡 I believe in this simple idea: Technology is powerful only when it empowers people.
+                </p>
+              </div>
+
+              <p>
+                From creating speech-to-text platforms, real-time apps, and automation workflows, to experimenting with datacenters and sustainability in Europe — I’m driven by curiosity and a desire to build impactful and meaningful things.
+              </p>
+
+              <h2 className="text-2xl font-bold mt-12 mb-4 text-indigo-500 dark:text-[#4cc9f0] font-deca">🎯 What I Do</h2>
+              <ul className="list-disc list-inside space-y-2 ml-4">
+                <li>Full-Stack development with <span className="font-semibold">Next.js, React, Node.js</span></li>
+                <li>Building secure and scalable business tools on <span className="font-semibold">Power Apps & Power Automate</span></li>
+                <li>Optimizing UI, performance, and cloud workflows</li>
+                <li>Testing + automation using <span className="font-semibold">Playwright.js</span></li>
+              </ul>
+              <p className="mt-4">
+                I love exploring the future — be it cloud, AI-driven automation, or sustainable digital infrastructures.
+              </p>
+
+              <h2 className="text-2xl font-bold mt-12 mb-4 text-indigo-500 dark:text-[#4cc9f0] font-deca">🧭 Mission & Values</h2>
+              <ul className="list-disc list-inside space-y-2 ml-4">
+                <li>Build with purpose</li>
+                <li>Stay curious forever</li>
+                <li>Make tech more human</li>
+              </ul>
+              <p className="mt-4">
+                And yes — I love good design, clean code, and projects that genuinely challenge me.
+              </p>
+
+              <h2 className="text-2xl font-bold mt-12 mb-4 text-indigo-500 dark:text-[#4cc9f0] font-deca">🚀 Outside the Code Editor</h2>
+              <p>
+                When I’m not coding, you’ll find me teaching, reading, creating content, working out, or discovering new tech in Europe!
+              </p>
+              
+              <div className="mt-8 font-medium">
+                👉 If you’re building something exciting, innovative, or a game-changer — I’d love to collaborate!
+              </div>
+            </div>
 
             <p className="text-gray-400 select-none font-semibold mb-1 dark:text-white/30 ">
               Contact
@@ -152,7 +170,7 @@ export default function About() {
           </div>
           <div className="flex mx-auto justify-center mt-16 select-none">
             <span className="font-black font-app text-2xl md:text-3xl align-text-bottom tracking-wider mx-3 md:mx-6">
-              dattebayo
+              Harsh Agarwal
             </span>
             {currentTheme === "dark" ? (
               <Image src={love_white} alt="love" width="30" className="-mt-4" />

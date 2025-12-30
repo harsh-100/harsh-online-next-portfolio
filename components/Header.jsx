@@ -14,14 +14,13 @@ const Header = () => {
   const router = useRouter().asPath;
   const [mounted, setMounted] = useState(false);
   let Links = [
-    { name: "timeline", link: "/timeline" },
-    { name: "work", link: "/work" },
-    { name: "about", link: "/about" },
-    { name: "tech", link: "/tech" },
-    // { name: "podcast", link: "/podcasts" },
-
-    // { name: "docs", link: "https://docs.harshagarwal.online/" },
-    { name: "docs", link: "https://harsh-100.github.io/learning-journey/" },
+    { name: "Timeline", link: "/timeline" },
+    { name: "Work", link: "/work" },
+    { name: "About", link: "/about" },
+    { name: "Tech", link: "/tech" },
+    { name: "Podcasts", link: "/podcasts" },
+    { name: "Bookshelf", link: "/bookshelf" },
+    // { name: "docs", link: "https://harsh-100.github.io/learning-journey/" },
   ];
   const [isScrolled, setIsScrolled] = useState(false);
   let [open, setOpen] = useState(false);
@@ -70,107 +69,116 @@ const Header = () => {
   if (!mounted) return null;
   const currentTheme = theme === "system" ? systemTheme : theme;
   return (
-    <nav
-      ref={touchRef}
-      className={`${
-        isScrolled && "bg-opacity-[0.5] shadow-md drop-shadow-lg "
-      } font-medium duration-500 bg-opacity-50 transition-all linear z-40 dark:text-white w-[75%] sm:w-[75%] md:w-[70%] lg:w-[55%] xl:w-[50%] max-w-6xl mx-auto  bg-white dark:bg-[#35353579] ${
-        open && "dark:bg-[#000] bg-opacity-100"
-      } drop-shadow-xs backdrop-blur-sm top-4 sticky rounded-2xl`}
-    >
-      <div className="flex justify-between md:space-x-10 lg:space-x-12 xl:space-x-16 md:flex items-center place-items-center md:justify-center py-3 md:px-10 px-8">
-        <div className="select-none order-2 md:order-1 cursor-pointer flex items-center text-gray-800">
-          {/* replace it with svg image of logo for my site reminder_1 */}
-          <Link href={"/"} className="">
-            <h3
-              className={`text-lg font-bold ${
-                currentTheme === "dark" ? "text-white" : "text-black"
-              } `}
-            >
-              Harsh
-            </h3>
-          </Link>
+    <div className="sticky top-4 z-40 w-full px-4 md:px-10 flex items-center">
+      <nav
+        ref={touchRef}
+        className={`${isScrolled && "bg-opacity-[0.5] shadow-md drop-shadow-lg "
+          } font-medium duration-500 bg-opacity-50 transition-all linear z-40 dark:text-white w-[75%] sm:w-[75%] md:w-[70%] lg:w-[55%] xl:w-[50%] max-w-6xl mx-auto  bg-white dark:bg-[#35353579] ${open && "dark:bg-[#000] bg-opacity-100"
+          } drop-shadow-xs backdrop-blur-sm top-4 sticky rounded-2xl`}
+      >
+        <div className="flex justify-between md:space-x-10 lg:space-x-12 xl:space-x-16 md:flex items-center place-items-center md:justify-center py-3 md:px-10 px-8">
+          <div className="select-none order-2 md:order-1 cursor-pointer flex items-center text-gray-800">
+            {/* replace it with svg image of logo for my site reminder_1 */}
+            <Link href={"/"} className="">
+              <h3
+                className={`text-lg font-bold ${currentTheme === "dark" ? "text-white" : "text-black"
+                  } `}
+              >
+                Harsh
+              </h3>
+            </Link>
 
-          {/* <Link href={"/"} className="">
+            {/* <Link href={"/"} className="">
             {currentTheme === "dark" ? (
               <Image src={pranjal_header_white} alt="header" width="100" />
             ) : (
               <Image src={pranjal_header_black} alt="header" width="100" />
             )}
           </Link> */}
-        </div>
-        {currentTheme === "dark" ? (
-          <button
-            onClick={() => {
-              setTheme("light");
-            }}
-            className="w-max md:order-8 fill-purple-600 "
-          >
-            <MdOutlineLightMode className="w-4 h-4 " />{" "}
-          </button>
-        ) : (
-          <button
-            onClick={() => {
-              setTheme("dark");
-            }}
-            className="w-max md:order-8 fill-purple-600 "
-          >
-            <MdOutlineDarkMode className="w-4 h-4" />{" "}
-          </button>
-        )}
+          </div>
+          {currentTheme === "dark" ? (
+            <button
+              onClick={() => {
+                setTheme("light");
+              }}
+              className="w-max md:order-8 fill-purple-600 "
+            >
+              <MdOutlineLightMode className="w-4 h-4 " />{" "}
+            </button>
+          ) : (
+            <button
+              onClick={() => {
+                setTheme("dark");
+              }}
+              className="w-max md:order-8 fill-purple-600 "
+            >
+              <MdOutlineDarkMode className="w-4 h-4" />{" "}
+            </button>
+          )}
 
-        <div
-          onClick={() => setOpen(!open)}
-          className="transition-all duration-500 ease-in order-3 text-lg flex flex-col space-y-[0.2rem]  cursor-pointer items-center font-semibold md:hidden"
-        >
           <div
-            className={` ${
-              open && "rotate-45 translate-y-[5px] "
-            } relative rounded-xl origin-center transition-all duration-500 ease-in w-4 h-[0.1125rem] dark:bg-white/70 dark:text-white/70 fill-black text-black bg-black`}
-          ></div>
-          <div
-            className={` ${
-              open && "opacity-0 translate-x-20"
-            } relative rounded-xl origin-center transition-all duration-1000 ease-in-out w-4 h-[0.1rem] dark:bg-white/70 dark:text-white/70 fill-black text-black bg-black `}
-          ></div>
-          <div
-            className={` ${
-              open && "-rotate-45 -translate-y-[5px]"
-            } relative rounded-xl origin-center transition-all duration-500 ease-in w-4 h-[0.1125rem] dark:bg-white/70 dark:text-white/70 fill-black text-black bg-black`}
-          ></div>
-        </div>
-        <ul
-          className={` rounded-3xl md:rounded-none  ${
-            open ? "dark:bg-[#000]" : "dark:bg-[#35353500]"
-          } bg-white  py-4 md:py-0 md:bg-inherit font-semibold order-4 md:flex md:items-center md:pb-0 pb-8 absolute md:static bg-light-blue md:bg-none md:z-auto z-[-1] left-0 w-full md:w-auto md:pl-0 pl-9 lg:transition-none transition-all duration-500 ease-in ${
-            open ? "top-[3.5rem]" : "top-[-490px]"
-          }`}
-        >
-          {Links.map((link) => (
-            <li key={link.name} className="md:ml-8 text-base md:my-0 my-7">
-              <Link
-                href={link.link}
-                onClick={() => clickHandler(`${link.name}`)}
-                className={`${
-                  router === link.link
+            onClick={() => setOpen(!open)}
+            className="transition-all duration-500 ease-in order-3 text-lg flex flex-col space-y-[0.2rem]  cursor-pointer items-center font-semibold md:hidden"
+          >
+            <div
+              className={` ${open && "rotate-45 translate-y-[5px] "
+                } relative rounded-xl origin-center transition-all duration-500 ease-in w-4 h-[0.1125rem] dark:bg-white/70 dark:text-white/70 fill-black text-black bg-black`}
+            ></div>
+            <div
+              className={` ${open && "opacity-0 translate-x-20"
+                } relative rounded-xl origin-center transition-all duration-1000 ease-in-out w-4 h-[0.1rem] dark:bg-white/70 dark:text-white/70 fill-black text-black bg-black `}
+            ></div>
+            <div
+              className={` ${open && "-rotate-45 -translate-y-[5px]"
+                } relative rounded-xl origin-center transition-all duration-500 ease-in w-4 h-[0.1125rem] dark:bg-white/70 dark:text-white/70 fill-black text-black bg-black`}
+            ></div>
+          </div>
+          <ul
+            className={` rounded-3xl md:rounded-none  ${open ? "dark:bg-[#000]" : "dark:bg-[#35353500]"
+              } bg-white  py-4 md:py-0 md:bg-inherit font-semibold order-4 md:flex md:items-center md:pb-0 pb-8 absolute md:static bg-light-blue md:bg-none md:z-auto z-[-1] left-0 w-full md:w-auto md:pl-0 pl-9 lg:transition-none transition-all duration-500 ease-in ${open ? "top-[3.5rem]" : "top-[-490px]"
+              }`}
+          >
+            {Links.map((link) => (
+              <li key={link.name} className="md:ml-8 text-base md:my-0 my-7">
+                <Link
+                  href={link.link}
+                  onClick={() => clickHandler(`${link.name}`)}
+                  className={`${router === link.link
                     ? " text-purple-400 font-out"
                     : " text-gray-700 dark:text-white font-out"
-                } hover:text-purple-500 dark:hover:text-purple-500 duration-500`}
-              >
-                <span>
-                  {link.name}
-                  {link.name === "timeline" && (
-                    <sup className="font-semibold text-[8px] border-sky-100 rounded bg-red-600 px-1 text-white">
-                      1
-                    </sup>
-                  )}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+                    } hover:text-purple-500 dark:hover:text-purple-500 duration-500`}
+                >
+                  <span>
+                    {link.name}
+                    {link.name === "Timeline" && (
+                      <sup className="font-semibold text-[8px] border-sky-100 rounded bg-red-600 px-1 text-white">
+                        1
+                      </sup>
+                    )}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </nav>
+
+
+      <div className="ml-4 flex-shrink-0">
+        <a
+          href="/Documents/Harsh-resume-germany.docx"
+          download
+          onClick={() => alert("Edit it & make your own resume😂. NO MORE PROCRASTINATION (That's why I'm using docx format BOY 😂). I understand the pain")}
+          title="You can download and Edit to make your own resume 😂"
+          className="inline-flex items-center justify-center p-3 md:px-5 md:py-2.5 border border-transparent text-sm font-medium rounded-xl shadow-lg text-white bg-indigo-600 hover:bg-indigo-700 transition-all duration-300 transform hover:-translate-y-1 active:scale-95 hover:text-white"
+        >
+          <span className="hidden md:inline mr-2">Resume</span>
+          <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+        </a>
       </div>
-    </nav>
+    </div>
   );
 };
 

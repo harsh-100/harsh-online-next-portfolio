@@ -5,6 +5,7 @@ import BooWhite from "@/public/boo-white.svg";
 import { BsArrowUpRight } from "react-icons/bs";
 import Contact from "@/components/Contact";
 import Experience from "@/components/Experience";
+import WorkshopGallery from "@/components/WorkshopGallery";
 import Head from "next/head";
 import Image from "next/image";
 import Link from "next/link";
@@ -38,25 +39,25 @@ export default function Home() {
       </Head>
       <div className="lg:min-h-screen px-10 sm:px-20 md:px-32 lg:mb-12 lg:px-60 mx-auto max-w-[75rem]">
         <div className="lg:h-screen 2xl:h-max max-w-[90rem] mx-auto">
-          <div className="flex flex-row justify-start items-center mt-20">
-            <Image
-              src={currentTheme === "dark" ? Avatar_White : Avatar_Black}
-              alt="harsh"
-              width="80"
-              height="80"
-            />
-            <div className="flex flex-col ml-4">
+          <div className="flex flex-row justify-between  items-center mt-20">
+
+
+            <div className="flex flex-col justify-between ml-4 hidden lg:block">
               <h2 className="flex sm:text-2xl md:text-2xl lg:text-2xl">
-                <span className="font-semibold">Harsh Agarwal</span>
+                <span className="font-semibold text-2xl">Since 2000 <br />
+                  {/* <span className="text-[#717171bb]"></span> */}
+
+                </span>
                 <span>
                   <Image
                     src={currentTheme === "dark" ? BooWhite : BooBlack}
                     alt="boo"
-                    width="25"
-                    height="25"
+                    width="50"
+                    height="15"
                   />
                 </span>
               </h2>
+
               <h3>
                 <Link
                   href={"https://www.linkedin.com/in/harsh-agarwal-669221192/"}
@@ -67,20 +68,50 @@ export default function Home() {
                   <BsArrowUpRight className="stroke-1 h-3" />
                 </Link>
               </h3>
+
+
+            </div>
+            <div className="relative group">
+              <Image
+                src="/images/profile.jpeg"
+                alt="harsh"
+                width="350"
+                height="150"
+                style={{ width: "400px", height: "160px" }}
+                className="rounded-lg grayscale group-hover:grayscale-0 transition-all duration-500 ease-in-out object-cover shadow-lg group-hover:shadow-2xl group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-500 rounded-lg pointer-events-none"></div>
             </div>
           </div>
           <div className="mt-12 text-base md:text-xl lg:text-xl xl:text-xl 2xl:text-xl">
             <p className="sm:leading-6 md:leading-6 lg:leading-8">
-              A wizard who loves design and code. I develop modern, reactive,
-              and user-friendly web applications using the latest technologies
-              currently. Believe a perfect blend of user inteface architecture
-              is one, where the goals and needs are accounted for in an elegant,
-              efficient, and robust design of the user interface.
+              <h1>Hi, I&apos;m <span className="text-[#FF6B00] font-bold">Harsh</span> 👋</h1>
+              <h2 className="font-semibold">
+                Full-Stack Developer & Automation Engineer
+              </h2>
+              <p className="text-neutral-700">
+                I build
+                <span className="font-bold text-[#6A00FF]"> fast</span>,
+                <span className="font-bold text-[#007C6D]"> scalable</span> and
+                <span className="font-bold text-[#FF2B6A]"> user-friendly</span> digital products.
+                {/* crafted to make your ideas real and your work easier. */}
+              </p>
+              <p className="text-neutral-700 mt-2">
+                What began as  <span className="underline decoration-wavy decoration-[#FF6B00]">curiosity</span> is now a passion for building
+                <span className="font-semibold text-[#6A00FF]"> scalable products</span> and
+                <span className="font-semibold text-[#FF2B6A]"> effortless experiences</span>.
+              </p>
+
+
             </p>
+
           </div>
         </div>
         <div className="mt-20 mx-auto">
           <Experience />
+        </div>
+        <div className="mt-20 mx-auto">
+          <WorkshopGallery />
         </div>
         <div className="mt-28 mx-auto ">
           <Contact />

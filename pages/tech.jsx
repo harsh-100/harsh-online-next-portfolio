@@ -11,18 +11,37 @@ import TechCard from "@/components/TechCard";
 
 const tech = () => {
   const data = [
+
     {
-      title: "VS Code",
+      title: "Power Apps",
       id: 0,
-      main: "/icons/vscode-original.svg",
-      desc: "Best coding IDE to ever exist, comes with tons of customization",
-      tag: "code",
-      bg: "bg-blue-50",
-      text: "text-blue-500",
+      main: "/icons/power-apps.svg",
+      desc: "A low-code development platform to quickly build custom business apps with drag-and-drop simplicity.",
+      tag: "develop",
+      bg: "bg-gray-900",
+      text: "text-gray-50",
+    },
+    {
+      title: "Power Automate",
+      id: 1,
+      main: "/icons/power-automate.svg",
+      desc: "A workflow automation tool that connects apps, services, and data to streamline repetitive tasks.",
+      tag: "develop",
+      bg: "bg-gray-900",
+      text: "text-gray-50",
+    },
+    {
+      title: "Next JS",
+      id: 2,
+      main: "/icons/nextjs-original.svg",
+      desc: "An open-source web development framework providing React-based web applications.",
+      tag: "develop",
+      bg: "bg-gray-900",
+      text: "text-gray-50",
     },
     {
       title: "JavaScript",
-      id: 1,
+      id: 3,
       main: "/icons/javascript-original.svg",
       desc: "A lightweight, interpreted, or just-in-time compiled programming language with first-class functions.",
       tag: "code",
@@ -31,7 +50,7 @@ const tech = () => {
     },
     {
       title: "TypeScript",
-      id: 2,
+      id: 4,
       main: "/icons/typescript-plain.svg",
       desc: "SuperScript of Javascript, made by microsoft with robust type safety.",
       tag: "code",
@@ -40,7 +59,7 @@ const tech = () => {
     },
     {
       title: "React JS",
-      id: 3,
+      id: 5,
       main: "/icons/react-original.svg",
       desc: "A free and open-source front-end JavaScript library for building user interfaces based on components",
       tag: "develop",
@@ -48,38 +67,20 @@ const tech = () => {
       text: "text-blue-500",
     },
     {
-      title: "Next JS",
-      id: 4,
-      main: "/icons/nextjs-original.svg",
-      desc: "An open-source web development framework providing React-based web applications.",
-      tag: "develop",
-      bg: "bg-gray-900",
-      text: "text-gray-50",
-    },
-
-    {
-      title: "Power Apps",
-      id: 5,
-      main: "/icons/power-apps.svg",
-      desc: "A low-code development platform to quickly build custom business apps with drag-and-drop simplicity.",
-      tag: "develop",
-      bg: "bg-gray-900",
-      text: "text-gray-50",
-    },
-
-    {
-      title: "Power Automate",
+      title: "VS Code",
       id: 6,
-      main: "/icons/power-automate.svg",
-      desc: "A workflow automation tool that connects apps, services, and data to streamline repetitive tasks.",
-      tag: "develop",
-      bg: "bg-gray-900",
-      text: "text-gray-50",
+      main: "/icons/vscode-original.svg",
+      desc: "Best coding IDE to ever exist, comes with tons of customization",
+      tag: "code",
+      bg: "bg-blue-50",
+      text: "text-blue-500",
     },
+
+
 
     {
       title: "Tailwind CSS",
-      id: 5,
+      id: 7,
       main: "/icons/tailwindcss-plain.svg",
       desc: "A utility-first CSS framework for rapidly building modern websites without ever leaving your HTML.",
       tag: "design",
@@ -88,7 +89,7 @@ const tech = () => {
     },
     {
       title: "Material UI",
-      id: 6,
+      id: 8,
       main: "/icons/materialui-original.svg",
       desc: "A comprehensive suite of UI tools to help you ship new features faster.",
       tag: "develop",
@@ -97,7 +98,7 @@ const tech = () => {
     },
     {
       title: "SASS",
-      id: 7,
+      id: 9,
       main: "/icons/sass-original.svg",
       desc: "CSS with superpowers. The most powerful professional grade CSS extension language in the world.",
       tag: "design",
@@ -106,7 +107,7 @@ const tech = () => {
     },
     {
       title: "Notion",
-      id: 8,
+      id: 10,
       main: "/notion-icon.svg",
       desc: "A new tool that blends your everyday work apps into one. It's the all-in-one workspace for you and your team.",
       tag: "productivity",
@@ -115,7 +116,7 @@ const tech = () => {
     },
     {
       title: "Figma",
-      id: 9,
+      id: 11,
       main: "/icons/figma-original.svg",
       desc: "A boon for webapp designers, from wireframe to animation, it has it all.",
       tag: "design",
@@ -124,7 +125,7 @@ const tech = () => {
     },
     {
       title: "GitHub",
-      id: 10,
+      id: 12,
       main: "/icons/github-original.svg",
       desc: "A developer's go-to platform for collaborating and showcasing their code.",
       tag: "platform",
@@ -133,7 +134,7 @@ const tech = () => {
     },
     {
       title: "Brave",
-      id: 11,
+      id: 13,
       main: "/brave-icon.svg",
       desc: "A privacy focused browser used to block ads and extra pops.",
       tag: "platform",
