@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 import Behance from "../public/icons/behance@2x.png";
-import { FaRegStar } from "react-icons/fa";
+import { FaOrcid, FaRegStar } from "react-icons/fa";
 import { FiGitBranch } from "react-icons/fi";
 import GitHub from "../public/icons/github@2x.png";
 import Gmail from "../public/icons/google@2x.png";
@@ -82,6 +82,16 @@ const Footer = () => {
           {/* Résumé{" "} */}
           <Image src={Gmail} alt="gmail" width="30" />
         </Link>
+        <Link
+          href="https://orcid.org/0009-0002-2806-1895"
+          target="blank"
+          rel="noreferrer"
+          className=" dark:hover:text-purple-400 hover:text-purple-600 font-semibold"
+        >
+          {" "}
+          {/* ORCID{" "} */}
+          <FaOrcid className=" text-2xl md:text-3xl" />
+        </Link>
       </div>
       <a
         href="https://github.com/harsh-100"
@@ -95,9 +105,8 @@ const Footer = () => {
           className="relative transition-all ease-in-out duration-1000   "
         >
           <p
-            className={` ${
-              isHovering && "scale-150 blur-[6px]"
-            } group font-bold animate-text duration-700 transition-all linear  group-hover:bg-white lg:text-gray-700 lg:dark:text-white/40 lg:group-hover:text-transparent bg-gradient-to-r mb-2 from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent text-sm sm:text-base md:text-lg`}
+            className={` ${isHovering && "scale-150 blur-[6px]"
+              } group font-bold animate-text duration-700 transition-all linear  group-hover:bg-white lg:text-gray-700 lg:dark:text-white/40 lg:group-hover:text-transparent bg-gradient-to-r mb-2 from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent text-sm sm:text-base md:text-lg`}
           >
             Harsh Agarwal
           </p>

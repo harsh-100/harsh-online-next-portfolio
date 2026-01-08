@@ -28,7 +28,7 @@ export default function Document() {
         {/* <!-- Twitter --> */}
         <meta property="twitter:card" content="summary_large_image" />
         <meta property="twitter:url" content="https://harshagarwal.dev/" />
-        <meta property="twitter:title" content="harsh ✦ Automation AI Engineer" />
+        <meta property="twitter:title" content="harsh agarwal ✦ Automation AI Engineer" />
         <meta
           property="twitter:description"
           content="Automation AI Engineer // Full-Stack Developer // Web"
@@ -43,7 +43,7 @@ export default function Document() {
         <meta property="og:title" content="harsh ✦ Automation AI Engineer" />
         <meta
           property="og:description"
-          content="Developer // Designer // Weeb"
+          content="Automation AI Engineer // Full-Stack Developer // Web"
         />
         <meta
           property="og:image"

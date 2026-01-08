@@ -1,4 +1,5 @@
 import { TfiLinkedin, TfiTwitterAlt } from "react-icons/tfi";
+import { FaOrcid } from "react-icons/fa";
 
 import Image from "next/image";
 import Rectangle from "../public/Rectangle.svg";
@@ -35,6 +36,17 @@ const Contact = () => {
             <TfiLinkedin className="text-[#CA6298] dark:text-[#ff339c] h-3 w-3 md:h-4 md:w-4 " />
             <h5 className="text-transparent dark:text-[#ff339c]">
               harsh Agarwal
+            </h5>
+          </a>
+          <a
+            href="https://orcid.org/0009-0002-2806-1895"
+            target="_blank"
+            rel="noopener noreferrer"
+            className=" flex align-middle items-center font-jak font-bold space-x-1 w-max "
+          >
+            <FaOrcid className="text-[#A6CE39] dark:text-[#A6CE39] h-3 w-3 md:h-4 md:w-4 " />
+            <h5 className="text-transparent dark:text-[#A6CE39]">
+              ORCID
             </h5>
           </a>
         </div>

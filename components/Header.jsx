@@ -18,8 +18,8 @@ const Header = () => {
     { name: "Work", link: "/work" },
     { name: "About", link: "/about" },
     { name: "Tech", link: "/tech" },
-    { name: "Podcasts", link: "/podcasts" },
-    { name: "Bookshelf", link: "/bookshelf" },
+    // { name: "Podcasts", link: "/podcasts" },
+    // { name: "Bookshelf", link: "/bookshelf" },
     // { name: "docs", link: "https://harsh-100.github.io/learning-journey/" },
   ];
   const [isScrolled, setIsScrolled] = useState(false);
@@ -66,8 +66,7 @@ const Header = () => {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
-  if (!mounted) return null;
-  const currentTheme = theme === "system" ? systemTheme : theme;
+  const currentTheme = mounted ? (theme === "system" ? systemTheme : theme) : "light";
   return (
     <div className="sticky top-4 z-40 w-full px-4 md:px-10 flex items-center">
       <nav

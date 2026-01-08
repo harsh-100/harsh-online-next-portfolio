@@ -34,13 +34,13 @@ export default function Home() {
   return (
     <>
       <NextSeo
-        title="Harsh Agarwal ✦ Full-Stack Developer"
-        description="Harsh Agarwal is a Full-Stack Developer and Automation Engineer specializing in MERN stack, Power Apps, and building scalable digital products."
+        title="Harsh Agarwal ✦ Automation AI Engineer"
+        description="Harsh Agarwal is a Automation AI Engineer specializing in MERN stack, Power Apps, and building scalable digital products."
         canonical="https://harshagarwal.dev/"
         openGraph={{
           url: 'https://harshagarwal.dev/',
-          title: 'Harsh Agarwal ✦ Full-Stack Developer',
-          description: 'Harsh Agarwal is a Full-Stack Developer and Automation Engineer specializing in MERN stack, Power Apps, and building scalable digital products.',
+          title: 'Harsh Agarwal ✦ Automation AI Engineer',
+          description: 'Harsh Agarwal is a Automation AI Engineer specializing in MERN stack, Power Apps, and building scalable digital products.',
           images: [
             {
               url: 'https://harshagarwal.dev/images/profile.jpeg',
@@ -117,7 +117,7 @@ export default function Home() {
             <p className="sm:leading-6 md:leading-6 lg:leading-8">
               <h1>Hi, I&apos;m <span className="text-[#FF6B00] font-bold">Harsh</span> 👋</h1>
               <h2 className="font-semibold">
-                Full-Stack Developer & Automation Engineer
+                Automation AI Engineer
               </h2>
               <p className="text-neutral-700">
                 I build
