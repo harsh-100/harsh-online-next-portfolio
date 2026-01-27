@@ -151,13 +151,14 @@ export default function About() {
               <span className="text-red-700 font-bold">GMail</span>{" "}
               <a
                 onClick={() =>
-                  navigator.clipboard.writeText("26harshagarwal@gmail.com")
+                  // take email from env
+                  navigator.clipboard.writeText(process.env.ADMIN_EMAIL)
                 }
                 className=" underline underline-offset-4 decoration-2 decoration-purple-400 group select-all font-semibold dark:hover:text-purple-400 hover:text-purple-700 cursor-pointer select "
-                href="mailto:26harshagarwal@gmail.com"
+                href={`mailto:${process.env.ADMIN_EMAIL}`}
               >
                 {" "}
-                26harshagarwal@gmail.com
+                {process.env.ADMIN_EMAIL}
               </a>{" "}
               or <span className="text-blue-700 font-bold">LinkedIn</span>{" "}
               <a

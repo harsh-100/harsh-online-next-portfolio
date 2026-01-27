@@ -4,7 +4,12 @@ import "@/styles/globals.css";
 import { ThemeProvider } from "next-themes";
 import { DefaultSeo } from "next-seo";
 
+import { useRouter } from "next/router";
+
 export default function App({ Component, pageProps }) {
+  const router = useRouter();
+  const isBusinessPage = router.pathname === "/business";
+
   return (
     <ThemeProvider enableSystem={true} attribute="class">
       <DefaultSeo
@@ -32,9 +37,9 @@ export default function App({ Component, pageProps }) {
         }}
       />
       <main className="land relative z-10">
-        <Header />
+        {!isBusinessPage && <Header />}
         <Component {...pageProps} />
-        <Footer />
+        {!isBusinessPage && <Footer />}
       </main>
     </ThemeProvider>
   );

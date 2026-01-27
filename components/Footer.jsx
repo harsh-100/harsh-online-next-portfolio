@@ -73,7 +73,7 @@ const Footer = () => {
           <Image src={Instagram} alt="instagram" width="30" />
         </a>
         <Link
-          href="mailto:26harshagarwal@gmail.com"
+          href={`mailto:${process.env.ADMIN_EMAIL}`}
           target="blank"
           rel="noreferrer"
           className=" dark:hover:text-purple-400 hover:text-purple-600 font-semibold"
