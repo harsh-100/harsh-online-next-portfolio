@@ -99,10 +99,13 @@ export default function Document() {
           rel="stylesheet"
         />
       </Head>
-      <body className="back font-out mx-auto bg-[#fffdfd] dark:bg-[#000000] overflow-x-hidden lg:transform-gpu ">
-        <Main />
-        <NextScript />
+      <body className="back font-out mx-auto bg-[#fffdfd] dark:bg-[#000000] overflow-x-hidden">
+        <div className="lg:transform-gpu">
+          <Main />
+          <NextScript />
+        </div>
         <div style={{ display: "none" }}>harsh agarwal indianmusk</div>
+        <script src="https://content-chat-agent.preview.emergentagent.com/api/embed.js" defer />
       </body>
     </Html>
   );
