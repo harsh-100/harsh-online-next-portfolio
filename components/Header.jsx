@@ -18,6 +18,7 @@ const Header = () => {
     { name: "Work", link: "/work" },
     { name: "About", link: "/about" },
     { name: "Tech", link: "/tech" },
+    { name: "Ideas", link: "/ideas" },
     // { name: "Podcasts", link: "/podcasts" },
     // { name: "Bookshelf", link: "/bookshelf" },
     // { name: "docs", link: "https://harsh-100.github.io/learning-journey/" },
