@@ -39,7 +39,7 @@ export const generateAdminEmail = (data) => {
               <div class="value">${data.method || 'Not specified'}</div>
               
               <div style="margin-top: 30px; font-size: 0.8em; color: #999;">
-                Sent from harshagarwal.dev/business
+                Sent from harshagarwal.dev/confused
               </div>
             </div>
           </div>

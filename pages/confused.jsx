@@ -1,15 +1,15 @@
-import { useState } from "react";
-import { NextSeo } from "next-seo";
-import Link from "next/link";
-import BusinessHero from "@/components/business/BusinessHero";
-import WhoThisIsFor from "@/components/business/WhoThisIsFor";
-import WhatIDo from "@/components/business/WhatIDo";
-import RealLifeUseCases from "@/components/business/RealLifeUseCases";
-import WhyChooseMe from "@/components/business/WhyChooseMe";
-import HowWeStart from "@/components/business/HowWeStart";
 import BusinessContactForm from "@/components/business/BusinessContactForm";
+import BusinessHero from "@/components/business/BusinessHero";
 import BusinessPageFooter from "@/components/business/BusinessPageFooter";
+import HowWeStart from "@/components/business/HowWeStart";
+import Link from "next/link";
+import { NextSeo } from "next-seo";
+import RealLifeUseCases from "@/components/business/RealLifeUseCases";
+import WhatIDo from "@/components/business/WhatIDo";
+import WhoThisIsFor from "@/components/business/WhoThisIsFor";
+import WhyChooseMe from "@/components/business/WhyChooseMe";
 import { businessContent } from "@/utils/businessContent";
+import { useState } from "react";
 
 export default function Business() {
     const [language, setLanguage] = useState("de");
@@ -24,9 +24,9 @@ export default function Business() {
             <NextSeo
                 title={content.seo.title}
                 description={content.seo.description}
-                canonical="https://harshagarwal.dev/business"
+                canonical="https://harshagarwal.dev/confused"
                 openGraph={{
-                    url: 'https://harshagarwal.dev/business',
+                    url: 'https://harshagarwal.dev/confused',
                     title: content.seo.title,
                     description: content.seo.description,
                     images: [
@@ -64,7 +64,7 @@ export default function Business() {
                             "@type": "Offer",
                             "description": "Free discussion. No obligation."
                         },
-                        "url": "https://harshagarwal.dev/business"
+                        "url": "https://harshagarwal.dev/confused"
                     })
                 }}
             />

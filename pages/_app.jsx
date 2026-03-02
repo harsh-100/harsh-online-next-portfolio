@@ -1,14 +1,14 @@
+import "@/styles/globals.css";
+
+import { DefaultSeo } from "next-seo";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import "@/styles/globals.css";
 import { ThemeProvider } from "next-themes";
-import { DefaultSeo } from "next-seo";
-
 import { useRouter } from "next/router";
 
 export default function App({ Component, pageProps }) {
   const router = useRouter();
-  const isBusinessPage = router.pathname === "/business";
+  const isBusinessPage = router.pathname === "/confused";
 
   return (
     <ThemeProvider enableSystem={true} attribute="class">

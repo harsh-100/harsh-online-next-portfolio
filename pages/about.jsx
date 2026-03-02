@@ -1,10 +1,11 @@
 import CategoryCard from "@/components/CategoryCard";
 import Flash from "@/public/Flash.svg";
-import { NextSeo } from "next-seo";
 import HeroBlack from "@/public/hero-black.jpg";
 import HeroWhite from "@/public/hero-black.jpg";
 import Image from "next/image";
+import { NextSeo } from "next-seo";
 import Rocket from "@/public/Rocket.svg";
+import Script from "next/script";
 import Sparkles from "@/public/Sparkles.svg";
 import love_black from "@/public/love-black.svg";
 import love_white from "@/public/love-white.svg";
@@ -44,6 +45,10 @@ export default function About() {
         }}
       />
       <main className="  max-w-screen ">
+        <Script
+          src="https://platform.linkedin.com/badges/js/profile.js"
+          strategy="afterInteractive"
+        />
         <div className=" mx-auto pt-16 -pb-10 max-w-7xl">
           <div className=" mx-auto flex flex-col ">
             <h1
@@ -182,7 +187,83 @@ export default function About() {
                 @harsh{" "}
               </a>{" "}
             </p>
+
+            <div className="mt-10 flex justify-center lg:hidden">
+              {currentTheme === "dark" ? (
+                <div
+                  className="badge-base LI-profile-badge"
+                  data-locale="en_US"
+                  data-size="large"
+                  data-theme="dark"
+                  data-type="VERTICAL"
+                  data-vanity="harsh-agarwal-669221192"
+                  data-version="v1"
+                >
+                  <a
+                    className="badge-base__link LI-simple-link"
+                    href="https://de.linkedin.com/in/harsh-agarwal-669221192?trk=profile-badge"
+                  >
+                  </a>
+                </div>
+              ) : (
+                <div
+                  className="badge-base LI-profile-badge"
+                  data-locale="en_US"
+                  data-size="large"
+                  data-theme="light"
+                  data-type="VERTICAL"
+                  data-vanity="harsh-agarwal-669221192"
+                  data-version="v1"
+                >
+                  <a
+                    className="badge-base__link LI-simple-link"
+                    href="https://de.linkedin.com/in/harsh-agarwal-669221192?trk=profile-badge"
+                  >
+                    Harsh Agarwal
+                  </a>
+                </div>
+              )}
+            </div>
           </div>
+
+          <aside className="hidden lg:block fixed right-6 top-1/4 z-20">
+            <div className="rounded-xl border border-gray-200/60 dark:border-white/10 bg-white/80 dark:bg-black/50 p-3 shadow-lg backdrop-blur-sm">
+              {currentTheme === "dark" ? (
+                <div
+                  className="badge-base LI-profile-badge"
+                  data-locale="en_US"
+                  data-size="large"
+                  data-theme="dark"
+                  data-type="VERTICAL"
+                  data-vanity="harsh-agarwal-669221192"
+                  data-version="v1"
+                >
+                  <a
+                    className="badge-base__link LI-simple-link"
+                    href="https://de.linkedin.com/in/harsh-agarwal-669221192?trk=profile-badge"
+                  >
+                  </a>
+                </div>
+              ) : (
+                <div
+                  className="badge-base LI-profile-badge"
+                  data-locale="en_US"
+                  data-size="large"
+                  data-theme="light"
+                  data-type="VERTICAL"
+                  data-vanity="harsh-agarwal-669221192"
+                  data-version="v1"
+                >
+                  <a
+                    className="badge-base__link LI-simple-link"
+                    href="https://de.linkedin.com/in/harsh-agarwal-669221192?trk=profile-badge"
+                  >
+                  </a>
+                </div>
+              )}
+            </div>
+          </aside>
+
           <div className="flex mx-auto justify-center mt-16 select-none">
             <span className="font-black font-app text-2xl md:text-3xl align-text-bottom tracking-wider mx-3 md:mx-6">
               Harsh Agarwal
