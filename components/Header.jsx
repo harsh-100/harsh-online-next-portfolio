@@ -4,8 +4,6 @@ import { useEffect, useRef, useState } from "react";
 
 import Image from "next/image";
 import Link from "next/link";
-import pranjal_header_black from "@/public/pranjal-header-black.svg";
-import pranjal_header_white from "@/public/pranjal-header-white.svg";
 import { useRouter } from "next/router";
 import { useTheme } from "next-themes";
 
@@ -87,14 +85,6 @@ const Header = () => {
                 Harsh
               </h3>
             </Link>
-
-            {/* <Link href={"/"} className="">
-            {currentTheme === "dark" ? (
-              <Image src={pranjal_header_white} alt="header" width="100" />
-            ) : (
-              <Image src={pranjal_header_black} alt="header" width="100" />
-            )}
-          </Link> */}
           </div>
           {currentTheme === "dark" ? (
             <button

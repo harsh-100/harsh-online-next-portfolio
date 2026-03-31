@@ -1,6 +1,6 @@
 # Portfolio Webiste
 
-![image](https://raw.githubusercontent.com/pranjalshikhar/portfolio-v3/main/public/readme_bg.png)
+![image](https://res.cloudinary.com/dekbrmxgq/image/upload/v1767134693/harshagarwal_lyqawa.jpg)
 
 ## Tech Stack
 - [Next JS 13](https://nextjs.org/) 💫
@@ -8,5 +8,5 @@
 - [TailwindCSS](https://tailwindcss.com/) ✨
 
 ## Repo Stats
-[![Protfolio](https://github-readme-stats.vercel.app/api/pin/?username=pranjalshikhar&repo=portfolio-v3&show_owner=true)](https://github.com/pranjalshikhar/portfolio-v3)
+[![Protfolio](https://github-readme-stats.vercel.app/api/pin/?username=harsh-100&repo=harsh-online-next-portfolio&show_owner=true)](https://github.com/harsh-100/harsh-online-next-portfolio)
 # harsh-online-next-portfolio
