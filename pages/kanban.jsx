@@ -1,22 +1,23 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import {
+  COLUMN_ORDER,
+  PRIORITY_CONFIG,
+  STATUS_CONFIG,
+} from "@/utils/kanbanConstants";
 import {
   DndContext,
   DragOverlay,
-  closestCorners,
   PointerSensor,
   TouchSensor,
+  closestCorners,
   useSensor,
   useSensors,
 } from "@dnd-kit/core";
-import { useDraggable } from "@dnd-kit/core";
-import { useDroppable } from "@dnd-kit/core";
+import { useCallback, useEffect, useMemo, useState } from "react";
+
 import { CSS } from "@dnd-kit/utilities";
 import { NextSeo } from "next-seo";
-import {
-  STATUS_CONFIG,
-  PRIORITY_CONFIG,
-  COLUMN_ORDER,
-} from "@/utils/kanbanConstants";
+import { useDraggable } from "@dnd-kit/core";
+import { useDroppable } from "@dnd-kit/core";
 
 // ═══════════════════════════════════════════════════════════════
 //  DRAGGABLE TASK CARD
@@ -253,7 +254,7 @@ function Toast({ message, type, onClose }) {
 
   return (
     <div
-      className={`fixed bottom-6 right-6 z-[100] flex items-center gap-2 px-4 py-3 rounded-xl shadow-xl backdrop-blur-md text-sm font-medium animate-slideUp
+      className={`fixed top-6 right-6 z-[100] flex items-center gap-2 px-4 py-3 rounded-xl shadow-xl backdrop-blur-md text-sm font-medium animate-slideUp
         ${type === "error"
           ? "bg-red-500/90 text-white"
           : type === "success"
