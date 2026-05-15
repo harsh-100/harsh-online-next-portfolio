@@ -1,64 +1,68 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import aizen from "@/public/work/aizen.jpg";
-import kamui from "@/public/work/kamui.jpg";
-import pokedex from "@/public/work/pokedex.jpg";
 import portfolio from "@/public/work/portfolio.jpg";
-import cryptohunter from "@/public/work/crypto-hunter.jpg";
-import redeye from "@/public/work/red-eye.jpg";
-import evo from "@/public/work/evo.jpg";
-import notion from "@/public/work/notion.jpg";
-import nike from "@/public/work/nike.jpg";
+import bc2bc from "@/public/work/bc2bc.png";
+import zeroToScalable from "@/public/work/zeroToScale.png";
+import diamondEcommerce from "@/public/work/diamond.png";
+import audigram from "@/public/work/audigram.png";
+import rootCareAi from "@/public/work/rootCareAi.png";
+import aiResearchAgent from "@/public/work/aiAgent.png";
+const placeholder = portfolio;
 
 const ProjectCard = () => {
   const data = [
     {
       id: 1,
-      image: aizen,
-      title: "Aizen",
-      description: "Create beautiful images and gifs of your source code",
-      link: "https://aizen.netlify.app/",
-      target: "_self",
-    },
-    {
-      id: 2,
-      image: kamui,
-      title: "Kamui",
-      description: "Kanban board for planner with superpowers",
-      link: "https://kamui-kanban.netlify.app/",
-      target: "_self",
-    },
-    {
-      id: 3,
-      image: pokedex,
-      title: "Pokedex",
-      description: "Gotta Catch'em All. Explore your Pokemon",
-      link: "https://pokedex-polly.netlify.app/",
-      target: "_self",
-    },
-    {
-      id: 4,
-      image: evo,
-      title: "Evo Gym",
-      description: "Gym Landing Page",
-      link: "https://evogymm.netlify.app/",
+      image: bc2bc,
+      title: "Bc2Bc",
+      description: "Business-to-business platform connecting companies.",
+      link: "https://bc2bc.com/",
       target: "_blank",
     },
     {
+      id: 2,
+      image: zeroToScalable,
+      title: "Zero to Scalable",
+      description:
+        "A 4-Layer Defense Architecture designed to handle high-concurrency scenarios with grace and efficiency.",
+      link: "https://github.com/harsh-100/zero_to_scalable",
+      target: "_blank",
+    },
+
+    { id: 3,
+      image: audigram,
+      title: "Audigram",
+      description: "An audio shorts platform for short-form audio content.",
+      link: "https://github.com/harsh-100/audigram",
+      target: "_blank",
+    },
+    {
+      id: 4,
+      image: diamondEcommerce,
+      title: "Diamond Commerce",
+      description:
+        "An investment-grade e-commerce portal for listing diamonds of different types.",
+      link: "https://github.com/harsh-100/investment-diamond-e-commerce",
+      target: "_blank",
+    },
+    
+     
+    {
       id: 5,
-      image: nike,
-      title: "Nike Store",
-      description: "Nike Store Landing Page",
-      link: "https://nikestore-polly.netlify.app/",
+      image: rootCareAi,
+      title: "Root Care AI",
+      description:
+        "AI web app that diagnoses diseases through a symptom-based questionnaire.",
+      link: "https://github.com/harsh-100/rootCareAi",
       target: "_blank",
     },
     {
       id: 6,
-      image: notion,
-      title: "Potion",
-      description: "Connected workspace where better, faster work happens.",
-      link: "https://potion-write.vercel.app/",
+      image: aiResearchAgent,
+      title: "AI Research Agent",
+      description: "An autonomous AI agent for conducting research tasks.",
+      link: "https://github.com/harsh-100/ai-research-agent",
       target: "_blank",
     },
     {
@@ -68,22 +72,6 @@ const ProjectCard = () => {
       description: "Portfolio made using Next.js and Tailwind CSS",
       link: "",
       target: "",
-    },
-    {
-      id: 8,
-      image: cryptohunter,
-      title: "Crypto Hunter",
-      description: "Get the Trending Crypto list with its Price",
-      link: "https://crytocurrencyhunter.netlify.app/",
-      target: "_self",
-    },
-    {
-      id: 9,
-      image: redeye,
-      title: "Red Eye",
-      description: "Question based website to know your movie genre",
-      link: "https://red-eye.netlify.app/",
-      target: "_self",
     },
   ];
 
@@ -101,10 +89,6 @@ const ProjectCard = () => {
               onClick={() => {
                 project.title === "Portfolio"
                   ? alert("You are already on this site! 🤩")
-                  : project.title === "Pokedex"
-                  ? alert(
-                      "Ash Ketchum asked you to open in desktop browser.. 🚀"
-                    )
                   : "";
               }}
             >
