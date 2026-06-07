@@ -1,4 +1,5 @@
 import { MdOutlineDarkMode, MdOutlineLightMode } from "react-icons/md";
+import { IoGameController } from "react-icons/io5";
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from "react";
 
@@ -16,14 +17,17 @@ const Header = () => {
     { name: "Work", link: "/work" },
     { name: "About", link: "/about" },
     { name: "Tech", link: "/tech" },
+  ];
+  const moreLinks = [
     { name: "Ideas", link: "/ideas" },
     { name: "Kanban", link: "/kanban" },
-    // { name: "Podcasts", link: "/podcasts" },
-    // { name: "Bookshelf", link: "/bookshelf" },
-    // { name: "docs", link: "https://harsh-100.github.io/learning-journey/" },
+    { name: "Podcast", link: "/podcasts", external: true },
+    { name: "Books", link: "/bookshelf" },
+    { name: "Confused", link: "/confused" },
   ];
   const [isScrolled, setIsScrolled] = useState(false);
   let [open, setOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
   const touchRef = useRef();
   const clickHandler = (link) => {
     if (router != link) {
@@ -40,6 +44,7 @@ const Header = () => {
       function handleClickOutside(event) {
         if (ref.current && !ref.current.contains(event.target)) {
           setOpen(false);
+          setMoreOpen(false);
         }
       }
       // Bind the event listener
@@ -150,12 +155,82 @@ const Header = () => {
                 </Link>
               </li>
             ))}
+
+            <li className="md:ml-8 text-base md:my-0 my-7 relative">
+              <button
+                onClick={() => setMoreOpen(!moreOpen)}
+                className="flex items-center gap-1 text-gray-700 dark:text-white font-out hover:text-purple-500 dark:hover:text-purple-500 duration-500"
+              >
+                More
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  className={`w-3.5 h-3.5 transition-transform duration-300 ${moreOpen ? "rotate-180" : ""}`}
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <ul
+                className={`${moreOpen ? "block" : "hidden"
+                  } mt-3 md:mt-0 pl-3 md:pl-0 space-y-3 md:space-y-0 md:absolute md:right-0 md:top-9 md:min-w-[170px] md:rounded-xl md:shadow-xl md:border md:border-gray-100 md:dark:border-white/10 md:bg-white md:dark:bg-[#1a1a1a] md:py-2 md:z-50`}
+              >
+                {moreLinks.map((item) =>
+                  item.external ? (
+                    <li key={item.name} className="md:px-4 md:py-2 md:hover:bg-gray-100 md:dark:hover:bg-white/5">
+                      <a
+                        href={item.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => {
+                          setMoreOpen(false);
+                          clickHandler(item.link);
+                        }}
+                        className="block text-gray-700 dark:text-white font-out hover:text-purple-500 dark:hover:text-purple-500 duration-500"
+                      >
+                        {item.name}
+                      </a>
+                    </li>
+                  ) : (
+                    <li key={item.name} className="md:px-4 md:py-2 md:hover:bg-gray-100 md:dark:hover:bg-white/5">
+                      <Link
+                        href={item.link}
+                        onClick={() => {
+                          setMoreOpen(false);
+                          clickHandler(item.name);
+                        }}
+                        className={`${router === item.link
+                          ? "text-purple-400 font-out"
+                          : "text-gray-700 dark:text-white font-out"
+                          } block hover:text-purple-500 dark:hover:text-purple-500 duration-500`}
+                      >
+                        {item.name}
+                      </Link>
+                    </li>
+                  )
+                )}
+              </ul>
+            </li>
           </ul>
         </div>
       </nav>
 
 
-      <div className="ml-4 flex-shrink-0">
+      <div className="ml-3 md:ml-4 flex-shrink-0">
+        <a
+          href="https://game.harshagarwal.dev"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Play the game! 🎮"
+          className="group relative inline-flex items-center justify-center p-3 md:px-5 md:py-2.5 rounded-xl text-sm font-bold text-white bg-gradient-to-r from-fuchsia-500 via-purple-500 to-indigo-500 bg-[length:200%_100%] shadow-lg shadow-purple-500/40 hover:shadow-purple-500/70 hover:bg-[position:100%_0] transition-all duration-500 transform hover:-translate-y-1 active:scale-95 hover:text-white animate-pulse"
+        >
+          <IoGameController className="h-5 w-5 md:mr-2 group-hover:rotate-12 transition-transform duration-300" />
+          <span className="hidden md:inline">Game Resume</span>
+        </a>
+      </div>
+
+      <div className="ml-3 md:ml-4 flex-shrink-0">
         <a
           href="/Documents/Harsh-resume-germany.docx"
           download

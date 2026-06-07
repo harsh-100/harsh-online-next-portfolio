@@ -1,29 +1,7 @@
-import { useEffect, useState } from "react";
 import Parser from "rss-parser";
 import { NextSeo } from "next-seo";
 
-const PodcastsPage = () => {
-  const [podcasts, setPodcasts] = useState([]);
-
-  useEffect(() => {
-    const fetchPodcasts = async () => {
-      try {
-        const parser = new Parser();
-        // Using a CORS proxy if needed, or fetching directly if allowed
-        // Note: Client-side RSS fetching often runs into CORS issues. 
-        // Ideally this should be done in getStaticProps or getServerSideProps.
-        // For now, we'll try fetching directly or via a proxy if this fails.
-        const feed = await parser.parseURL("https://anchor.fm/s/3bccfb9c/podcast/rss");
-
-        setPodcasts(feed.items);
-      } catch (error) {
-        console.error("Error fetching podcasts:", error);
-      }
-    };
-
-    fetchPodcasts();
-  }, []);
-
+const PodcastsPage = ({ podcasts }) => {
   return (
     <>
       <NextSeo
@@ -80,5 +58,29 @@ const PodcastsPage = () => {
     </>
   );
 };
+
+export async function getStaticProps() {
+  let podcasts = [];
+
+  try {
+    const parser = new Parser();
+    const feed = await parser.parseURL("https://anchor.fm/s/3bccfb9c/podcast/rss");
+    // Keep only serializable fields Next.js can pass as props
+    podcasts = (feed.items || []).map((item) => ({
+      title: item.title || "",
+      contentSnippet: item.contentSnippet || "",
+      pubDate: item.pubDate || null,
+      link: item.link || "",
+    }));
+  } catch (error) {
+    console.error("Error fetching podcasts:", error);
+  }
+
+  return {
+    props: { podcasts },
+    // Re-fetch the feed at most once per hour (ISR)
+    revalidate: 3600,
+  };
+}
 
 export default PodcastsPage;
