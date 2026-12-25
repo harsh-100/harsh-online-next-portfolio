@@ -20,6 +20,14 @@ export default function Ideas() {
   // Status toggling
   const [togglingId, setTogglingId] = useState(null);
 
+  // Pagination
+  const PAGE_SIZE = 10;
+  const [page, setPage] = useState(1);
+  const totalPages = Math.max(1, Math.ceil(ideas.length / PAGE_SIZE));
+  const currentPage = Math.min(page, totalPages);
+  const pageStart = (currentPage - 1) * PAGE_SIZE;
+  const pagedIdeas = ideas.slice(pageStart, pageStart + PAGE_SIZE);
+
   const storedPin = typeof window !== "undefined" ? sessionStorage.getItem("ideas_pin") : null;
 
   useEffect(() => {
@@ -324,7 +332,9 @@ export default function Ideas() {
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-gray-200 dark:divide-gray-700">
-                        {ideas.map((idea, index) => (
+                        {pagedIdeas.map((idea, i) => {
+                          const index = pageStart + i;
+                          return (
                           <tr
                             key={idea.id}
                             className="hover:bg-gray-50 dark:hover:bg-gray-800/40 transition-colors duration-150"
@@ -374,10 +384,37 @@ export default function Ideas() {
                               </button>
                             </td>
                           </tr>
-                        ))}
+                        );
+                        })}
                       </tbody>
                     </table>
                   </div>
+                  {totalPages > 1 && (
+                    <div className="flex items-center justify-between px-6 py-3 border-t border-gray-200 dark:border-gray-700 text-sm">
+                      <span className="text-gray-500 dark:text-gray-400">
+                        {pageStart + 1}–{Math.min(pageStart + PAGE_SIZE, ideas.length)} of {ideas.length}
+                      </span>
+                      <div className="flex items-center gap-2">
+                        <button
+                          onClick={() => setPage(currentPage - 1)}
+                          disabled={currentPage === 1}
+                          className="px-3 py-1.5 rounded-lg border border-gray-300 dark:border-gray-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-purple-100 dark:hover:bg-purple-900/30 dark:text-gray-200"
+                        >
+                          Prev
+                        </button>
+                        <span className="dark:text-gray-200">
+                          Page {currentPage} / {totalPages}
+                        </span>
+                        <button
+                          onClick={() => setPage(currentPage + 1)}
+                          disabled={currentPage === totalPages}
+                          className="px-3 py-1.5 rounded-lg border border-gray-300 dark:border-gray-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-purple-100 dark:hover:bg-purple-900/30 dark:text-gray-200"
+                        >
+                          Next
+                        </button>
+                      </div>
+                    </div>
+                  )}
                 </div>
               )}
             </div>
