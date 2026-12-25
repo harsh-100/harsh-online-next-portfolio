@@ -30,30 +30,39 @@ export default async function handler(req, res) {
 }
 
 async function getIdeas(req, res) {
-  const response = await fetch(
-    `https://api.notion.com/v1/databases/${databaseId}/query`,
-    {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${process.env.NOTION_TOKEN}`,
-        "Notion-Version": "2022-06-28",
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        sorts: [{ timestamp: "created_time", direction: "descending" }],
-      }),
+  // Notion returns max 100 results per query, so follow the cursor to get all
+  const results = [];
+  let cursor = undefined;
+  do {
+    const response = await fetch(
+      `https://api.notion.com/v1/databases/${databaseId}/query`,
+      {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${process.env.NOTION_TOKEN}`,
+          "Notion-Version": "2022-06-28",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          page_size: 100,
+          sorts: [{ timestamp: "created_time", direction: "descending" }],
+          ...(cursor ? { start_cursor: cursor } : {}),
+        }),
+      }
+    );
+
+    if (!response.ok) {
+      const err = await response.json();
+      console.error("Notion query error:", err);
+      return res.status(500).json({ error: "Failed to fetch ideas" });
     }
-  );
 
-  if (!response.ok) {
-    const err = await response.json();
-    console.error("Notion query error:", err);
-    return res.status(500).json({ error: "Failed to fetch ideas" });
-  }
+    const data = await response.json();
+    results.push(...data.results);
+    cursor = data.has_more ? data.next_cursor : undefined;
+  } while (cursor);
 
-  const data = await response.json();
-
-  const ideas = data.results.map((page) => {
+  const ideas = results.map((page) => {
     // Get the title property (first title-type property found)
     let ideaText = "";
     for (const key in page.properties) {
